@@ -61,7 +61,15 @@ h2 { font-size: 1.5rem; font-weight: 550; letter-spacing: -.025em; line-height: 
 .page-intro { display: grid; grid-template-columns: 1fr 190px; gap: 3.5rem; align-items: center; margin-bottom: 2.5rem; }
 .page-intro .post-header { margin-bottom: 1.4rem; }
 .intro-lead { font-size: 1.125rem; line-height: 1.7; max-width: 37rem; margin-bottom: 1.3rem; }
-.intro-profile img { display: block; width: 100%; height: auto; border-radius: 8px; }
+.intro-profile figure { aspect-ratio: 1; overflow: hidden; border-radius: 8px; }
+.intro-profile img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scale(1.42);
+  transform-origin: 50% 44%;
+}
 .social-top { display: flex; flex-direction: column; gap: .5rem; }
 .contact-icons { display: flex; gap: 1.1rem; flex-wrap: wrap; font-size: .9375rem; }
 .contact-note { font-size: .9375rem; }
