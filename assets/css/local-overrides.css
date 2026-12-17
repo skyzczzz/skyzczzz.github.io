@@ -60,7 +60,7 @@ h2 { font-size: 1.5rem; font-weight: 550; letter-spacing: -.025em; line-height: 
 .desc { color: var(--muted); font-size: 1rem; margin: 0; }
 .page-intro { display: grid; grid-template-columns: 1fr 190px; gap: 3.5rem; align-items: center; margin-bottom: 2.5rem; }
 .page-intro .post-header { margin-bottom: 1.4rem; }
-.intro-lead { font-size: 1.125rem; line-height: 1.7; max-width: 37rem; margin-bottom: 1.3rem; }
+.intro-lead { font-size: 1.125rem; line-height: 1.7; max-width: 40rem; text-wrap: balance; margin-bottom: 1.3rem; }
 .intro-profile figure { aspect-ratio: 1; overflow: hidden; border-radius: 8px; }
 .intro-profile img {
   display: block;
@@ -74,15 +74,17 @@ h2 { font-size: 1.5rem; font-weight: 550; letter-spacing: -.025em; line-height: 
 .contact-icons { display: flex; gap: 1.1rem; flex-wrap: wrap; font-size: .9375rem; }
 .contact-note { font-size: .9375rem; }
 .contact-note a { color: var(--muted); }
-.bio-copy p { max-width: 58rem; }
-.bio-copy ul { list-style: none; padding: 1rem 1.5rem; margin: 1.5rem 0; background: var(--soft); border-left: 2px solid var(--accent); border-radius: 0 5px 5px 0; }
-.bio-copy li { padding: .4rem 0; }
+.bio-copy p { max-width: 58rem; text-wrap: pretty; }
+.research-areas { list-style: none; padding: 1rem 1.5rem; margin: 1.5rem 0; background: var(--soft); border-left: 2px solid var(--accent); border-radius: 0 5px 5px 0; }
+.research-areas li { text-wrap: pretty; }
+.research-areas li + li { margin-top: .95rem; }
+.research-areas h3 { font-size: 1rem; font-weight: 600; line-height: 1.5; margin-bottom: .15rem; }
 strong { font-weight: 600; }
 .section-heading { display: flex; justify-content: space-between; align-items: baseline; gap: 1.25rem; padding-top: 2.6rem; margin: 0 0 1.35rem; }
 .section-heading > a { font-size: .9375rem; flex-shrink: 0; }
 .table { width: 100%; border-collapse: collapse; text-align: left; }
 .table th, .table td { padding: .8rem 0; vertical-align: top; border-bottom: 1px solid var(--line); }
-.table th { width: 7.5rem !important; padding-right: 1.5rem; white-space: nowrap; color: var(--muted); font-size: .875rem; font-weight: 450; }
+.table th { width: 7.5rem; padding-right: 1.5rem; white-space: nowrap; color: var(--muted); font-size: .875rem; font-weight: 450; }
 .publication-note { color: var(--muted); font-size: .875rem; margin: 0 0 1.25rem; }
 ol.bibliography { list-style: none; margin: 0; padding: 0; }
 ol.bibliography > li { padding: 1.6rem 0; border-bottom: 1px solid var(--line); }
@@ -95,6 +97,8 @@ ol.bibliography > li:first-child { padding-top: .5rem; }
 .author strong { color: var(--ink); }
 .periodical { font-size: .875rem; color: var(--accent); line-height: 1.6; margin-bottom: .65rem; }
 .periodical em { font-style: normal; font-weight: 550; }
+.contribution { display: inline-block; color: var(--muted); }
+.contribution::before { content: "·"; margin-inline: .25rem .5rem; }
 .links { display: flex; flex-wrap: wrap; gap: .5rem; }
 .links a { display: inline-flex; align-items: center; padding: .2rem .7rem; min-height: 34px; border: 1px solid var(--line); border-radius: 4px; font-size: .875rem; }
 .links a:hover { background: var(--soft); border-color: var(--accent); text-decoration: none; }
@@ -120,16 +124,16 @@ h2.bibliography { font-family: Georgia, "Times New Roman", serif; font-size: 1.7
   .intro-lead { margin: 0; }
   .page-intro h1 { font-size: 2.7rem; }
   .desc { font-size: .9375rem; }
-  .bio-copy ul { padding: .7rem 1rem; }
+  .research-areas { padding: 1rem; }
   .publications .row { grid-template-columns: 110px minmax(0, 1fr); gap: 1rem; }
   .section-heading { padding-top: 2rem; }
   .section-heading h2 { font-size: 1.3rem; }
-  .table th { width: 6rem !important; padding-right: .8rem; }
+  .table th { width: 6rem; padding-right: .8rem; }
 }
 @media (max-width: 420px) {
   .site-nav { flex-wrap: wrap; justify-content: center; gap: 0; padding-block: .65rem; }
   .site-name { width: 100%; text-align: center; }
-  .nav-links { gap: 1.25rem; }
+  .nav-links { gap: 1rem; }
   .page-intro { grid-template-columns: minmax(0, 1fr) 95px; gap: 1.2rem; }
   .page-intro h1 { font-size: 2.25rem; }
   .publications .row { grid-template-columns: 1fr; }
@@ -140,12 +144,4 @@ h2.bibliography { font-family: Georgia, "Times New Roman", serif; font-size: 1.7
   .site-header, .skip-link { display: none; }
   .main-content { padding-top: 0; }
   .publications li, .news tr { break-inside: avoid; }
-}
-.contribution { display: inline-block; color: var(--muted); margin-left: .65rem; font-size: .875rem; }
-
-/* Keep the expanded navigation comfortable on narrow screens. */
-@media (max-width: 650px) {
-  .site-nav { flex-wrap: wrap; justify-content: center; gap: 0; padding-block: .65rem; }
-  .site-name { width: 100%; text-align: center; }
-  .nav-links { gap: .65rem; }
 }

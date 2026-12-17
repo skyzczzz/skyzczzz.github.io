@@ -29,14 +29,6 @@ The full academic pages were restored from commit `625fc1c`, polished, and updat
 
 To publish after review, commit and push to `skyzczzz/skyzczzz.github.io`. GitHub Pages uses `main` and `/ (root)`. `.nojekyll` keeps the site as plain static HTML.
 
-## Travel map
+## Paused pages
 
-`travel/index.html` is the travel page. All places live in `assets/data/travel.json` so one edit updates the map and place lists together. The map uses locally bundled Leaflet 1.9.4 (license in `assets/vendor/leaflet/LICENSE`) and OpenStreetMap tiles with visible attribution.
-
-To add a place, append an object to `places` with a unique lowercase `id`, `name`, `country`, `status` (`visited`, `planned`, or `wishlist`), numeric `lat` and `lng`, and optional `when` and `note` strings. Coordinates should describe the destination, not a street address. Keep country names consistent so counts remain accurate. Move a wishlist place to `visited` after a trip. No build step is needed; commit and push the data file to publish updates.
-
-You can also tell Codex the city/region, country, visited/planned/wishlist status, and optional dates or notes to add. Nothing is inferred from the academic bio.
-
-Coordinate reference: Natural Earth’s worldwide `ne_10m_admin_1_states_provinces` and `ne_10m_populated_places` datasets, matched locally. State/province pins use approximate label locations; they do not imply visits to a particular city. Source: https://www.naturalearthdata.com/ and https://github.com/nvkelso/natural-earth-vector .
-
-The initial list contains 24 visited destinations, with Jiangsu and Texas labelled as home bases. Sydney is planned for December 2026; Vienna is tentative for 2027. Future trips appear separately from visited places. The public page keeps the map and compact country-grouped lists, without dashboard counters, search, or filter controls. Panama City is interpreted as Panama, and New York as the state, matching the surrounding state entries.
+Travel is offline. The [travel source and restoration instructions](.github/paused/README.md) are preserved in Git outside the published site. The repository and its history remain visible to anyone with repository access.
